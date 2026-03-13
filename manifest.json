@@ -1,0 +1,16 @@
+{
+  "name": "skills-local",
+  "version": 1,
+  "skills": [
+    {
+      "name": "skill-vetter",
+      "source": "local-copy",
+      "status": "active"
+    },
+    {
+      "name": "playwright",
+      "source": "pending-import",
+      "status": "planned"
+    }
+  ]
+}
